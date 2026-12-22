@@ -221,7 +221,7 @@ database_slb.dropna()
 # SLBs Correlation with factors (Crude oil, Coal, Natural gas, Electricity, Inflation), I use regression OLS calcutation loss function this method 
 # so I can get SLBs the almost influence weight of the factors.
 
-# This part coding referance JULYEDU.COM.
+# This part coding reference JULYEDU.COM.
 
 # Oil price
 y1 = database_slb
@@ -324,7 +324,7 @@ plot_learning_curve(Ridge(alpha=10), X_train, y1_train)
 plot_learning_curve(Lasso(alpha=10), X_train, y1_train)
 
 ###############################################################################################################################################################
-# This part coding referEnce JULYEDU.COM.
+# This part coding reference JULYEDU.COM.
 
 # Coal price
 y2 = database_slb
@@ -431,7 +431,7 @@ plot_learning_curve(Ridge(alpha=10), X_train, y2_train)
 plot_learning_curve(Lasso(alpha=10), X_train, y2_train)
 
 ###############################################################################################################################################################
-# This part coding referance JULYEDU.COM.
+# This part coding reference JULYEDU.COM.
 # Gas price
 y3 = database_slb
 X = gas_df['close']
