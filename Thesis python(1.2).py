@@ -221,6 +221,8 @@ database_slb.dropna()
 # SLBs Correlation with factors (Crude oil, Coal, Natural gas, Electricity, Inflation), I use regression OLS calcutation loss function this method 
 # so I can get SLBs the almost influence weight of the factors.
 
+# This part coding referance JULY.EDU.
+
 # Oil price
 y1 = database_slb
 X = oil_df['close']
@@ -322,6 +324,8 @@ plot_learning_curve(Ridge(alpha=10), X_train, y1_train)
 plot_learning_curve(Lasso(alpha=10), X_train, y1_train)
 
 ###############################################################################################################################################################
+# This part coding referance JULY.EDU.
+
 # Coal price
 y2 = database_slb
 X = coal_df['close']
@@ -427,6 +431,7 @@ plot_learning_curve(Ridge(alpha=10), X_train, y2_train)
 plot_learning_curve(Lasso(alpha=10), X_train, y2_train)
 
 ###############################################################################################################################################################
+# This part coding referance JULY.EDU.
 # Gas price
 y3 = database_slb
 X = gas_df['close']
@@ -609,6 +614,8 @@ Cocoa_df['close'].plot(title='Cocoa price')
 
 ##################################################################################################################################################################
 ##################################################################################################################################################################
+# This part coding referance JULY.EDU.
+
 # Gold price with SLBs weight
 y1 = database_slb
 X = gold_df['close']
@@ -646,6 +653,8 @@ plt.figure()
 plot_learning_curve(LinearRegression(), X_train, y1_train)
 
 ###################################################################################################################################################################
+# This part coding referance JULY.EDU.
+
 # Coffee price with SLBs
 y1 = database_slb
 X = coffee_df['close']
@@ -683,6 +692,8 @@ plt.figure()
 plot_learning_curve(LinearRegression(), X_train, y1_train)
 
 ###################################################################################################################################################################
+# This part coding referance JULY.EDU.
+
 # Cocoa price with SLBs
 y1 = database_slb
 X = Cocoa_df['close']
