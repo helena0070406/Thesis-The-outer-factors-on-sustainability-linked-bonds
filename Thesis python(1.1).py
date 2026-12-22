@@ -230,7 +230,7 @@ database_slb.dropna()
 # so I can get SLBs the almost influence weight of the factors.
 
 
-# This part coding referance JULY.EDU.
+# This part coding reference JULY.EDU.
 
 
 # Oil price
@@ -334,7 +334,7 @@ plot_learning_curve(Ridge(alpha=10), X_train, y1_train)
 plot_learning_curve(Lasso(alpha=10), X_train, y1_train)
 
 ###############################################################################################################################################################
-# This part coding referance JULY.EDU.
+# This part coding reference JULY.EDU.
 
 # Coal price
 y2 = database_slb
@@ -441,7 +441,7 @@ plot_learning_curve(Ridge(alpha=10), X_train, y2_train)
 plot_learning_curve(Lasso(alpha=10), X_train, y2_train)
 
 ###############################################################################################################################################################
-# This part coding referance JULY.EDU.
+# This part coding reference JULY.EDU.
 
 # Gas price
 
@@ -626,7 +626,7 @@ Cocoa_df['close'].plot(title='Cocoa price')
 
 ##################################################################################################################################################################
 ##################################################################################################################################################################
-# This part coding referance JULY.EDU.
+# This part coding reference JULY.EDU.
 
 # Gold price with SLBs weight
 
@@ -666,7 +666,7 @@ plt.figure()
 plot_learning_curve(LinearRegression(), X_train, y1_train)
 
 ###################################################################################################################################################################
-# This part coding referance JULY.EDU.
+# This part coding reference JULY.EDU.
 
 # Coffee price with SLBs
 y1 = database_slb
@@ -705,7 +705,7 @@ plt.figure()
 plot_learning_curve(LinearRegression(), X_train, y1_train)
 
 ###################################################################################################################################################################
-# This part coding referance JULY.EDU.
+# This part coding reference JULY.EDU.
 
 # Cocoa price with SLBs
 y1 = database_slb
